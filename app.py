@@ -7,7 +7,7 @@ role = st.selectbox("job role", ["python developer", "java developer", "Data Ana
 key = st.secrets["grok_api"]
 client = Groq(api_key = key)
 prompt ="Generate 5 interview question for the role of " +role
-if st.bottom("Generate response"):
+if st.button("Generate response"):
   Response = Client.chat.completions.create(
      model = "openai/gpt-oss-safeguard-20b",
     messages=[ 
